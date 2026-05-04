@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 from typing import List
 import os 
 
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://kabiraj24a:Nepal123@kabirajjj-db.postgres.database.azure.com/cloud24a")
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://kabiraj24a:Nepal123@kabirajjj-db.postgres.database.azure.com:5432/postgres")
 engine = create_engine(DATABASE_URL)
 SessionLocal = sessionmaker(bind=engine)
 Base = declarative_base()
